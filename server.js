@@ -20,6 +20,9 @@ app.use(morgan('dev'));
 const ALLOWED_ORIGINS = [
   'https://almanahcarefoundation.org',
   'https://www.almanahcarefoundation.org',
+  'http://almanahcarefoundation.org',
+  'http://www.almanahcarefoundation.org',
+  'https://almanahcarefoundation.onrender.com',
   'http://localhost:3000',
   'http://127.0.0.1:5500'
 ];
