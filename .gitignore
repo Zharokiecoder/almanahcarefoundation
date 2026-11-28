@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/
+dist/
+npm-debug.log*
+server.log
+server.err.log
+.idea/
